@@ -1,0 +1,61 @@
+* {
+    font-family: Arial;
+}
+
+h1 {
+    color: orangered;
+    margin: 10px;
+    font-family: Arial;
+    text-decoration: underline;
+}
+
+h2,
+p {
+    text-align: center;
+}
+
+.importante {
+    color: red;
+    font-weight: bold;
+}
+
+#especial {
+    background-color: yellow;
+    padding: 5px;
+}
+
+img[alt] {
+    /*solid para que este en linea*/
+    border: 10px dotted orchid;
+}
+
+div strong {
+    color: blue;
+}
+
+div em {
+    color: green;
+}
+
+h3+p {
+    font-style: italic;
+}
+
+a:hover {
+    color: red;
+}
+
+/*cambia primera letra del parrafo*/
+p::first-letter {
+    font-size: 24px;
+    color: blueviolet;
+}
+
+.externa {
+    background-color: aqua;
+    border: 2px dashed blue;
+    padding: 15px;
+    text-align: center;
+    margin: 20px auto;
+    width: 250px;
+}
